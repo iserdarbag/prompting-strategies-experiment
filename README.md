@@ -1,6 +1,6 @@
 # Prompting strategies experiment
 
-A web app that runs a controlled experiment: does the way an AI tutor is prompted change how much students learn from it? It was built for a final project in Management Information Systems at Boğaziçi University (January 2026). Three of us did the study; I built the app.
+A web app that runs a controlled experiment: does the way an AI tutor is prompted change how much students learn from it? It was our undergraduate thesis in Management Information Systems at Boğaziçi University (January 2026). Three of us did the study; I built the app.
 
 Each participant takes a pre-test, studies with an AI tutor for 2 to 7 minutes, and takes a post-test. They do this twice, first for SQL and then for effective communication, and finish with a survey on cognitive load and the tutor. The participants were Turkish-speaking students, so the interface, the tests and the tutor prompts are in Turkish.
 
@@ -35,7 +35,7 @@ Scores did rise from pre-test to post-test in SQL (p = 0.021) and in communicati
 
 The SQL gap is weaker than it looks. The Socratic group started 1.5 points above the step-by-step group, and all three groups finished within 0.13 points of each other.
 
-The full report, with the literature review, every statistical test and the G1 and G2 prompts, is in [docs/report.pdf](docs/report.pdf).
+The full report, with the literature review and every statistical test, is in [docs/report.pdf](docs/report.pdf). Its appendix has an earlier wording of the G1 and G2 prompts; the current wording is in the code.
 
 ## How it works
 
